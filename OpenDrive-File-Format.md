@@ -24,9 +24,10 @@ The following traffic signs can be processed by the driver behaviour module and 
 ### How to add to the scenery
 
 The following XML-code underneath a `<road>`-Element will add a signal.
-```
+```xml
 <signals>
-    <signal s="10" t="-10" zOffset="0" hOffset="0" value="50" pitch="0" id="999" name="Max Speed 50" dynamic="no" orientation="-" country="DE" type="274" subtype="50" unit="km/h"/>
+    <signal s="10" t="-10" zOffset="0" hOffset="0" value="50" pitch="0" id="999" name="Max Speed 50" 
+     dynamic="no" orientation="-" country="DE" type="274" subtype="50" unit="km/h"/>
 </signals>
 ```
 
