@@ -18,11 +18,13 @@ The (Scenario.xosc?) contains information regarding the dynamic components of a 
 
 see: [rickroll](Open-Scenario-File-Format)
 
-### systemConfigBlueprint.xml
-
 ### PedestrianModelsCatalog.xosc
+Defines models for different types of pedestrians in OpenSCENARIO format.
 
 ### VehicleModelsCatalog.xosc
+Defines models for different types of vehicles in OpenSCENARIO format.
+
+### systemConfigBlueprint.xml
 
 ### ProfilesCatalog.xml
 
