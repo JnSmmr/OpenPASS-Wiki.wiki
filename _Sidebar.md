@@ -1,3 +1,3 @@
 ### Configuration Files
 
-* [OpenDrive](OpenDrive File Format)
+* [OpenDrive](OpenDrive-File-Format)
