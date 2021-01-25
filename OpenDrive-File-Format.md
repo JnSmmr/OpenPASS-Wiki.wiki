@@ -5,6 +5,7 @@ OpenDrive (.xodr) files are used in the simulation to define the road network an
 * [Supported Features](#supported-features)
     - [Traffic Signs](#traffic-signs)
     - [Traffic Lights](#traffic-lights)
+* [Noteworthy Unsupported Features](#noteworthy-unsupported-features)
 
 # Supported Features
 
@@ -62,3 +63,8 @@ TODO: when the code is on github link the necessary files
 
 TODO: add when implemented
 
+# Noteworthy unsupported features
+
+This is not a list of all currently unsupported features but some of the most important ones.
+
+* Elevation of roads
