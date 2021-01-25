@@ -1,6 +1,14 @@
 OpenDrive (.xodr) files are used in the simulation to define the road network and other static objects in the scene. The core framework supports the [OpenDrive Standard 1.4](https://www.asam.net/standards/detail/opendrive/older/) to some degree. The current specification can be seen on the [original website](https://www.asam.net/standards/detail/opendrive/).
 
+# Table of Contents
+
+* [Supported Features](#supported-features)
+    - [Traffic Signs](#traffic-signs)
+    - [Traffic Lights](#traffic-lights)
+
 # Supported Features
+
+This section will give an overview of all features in OpenDrive that have an impact on driver behaviour. For the behaviour irrelevant parts like the definition of roads will not be discussed.
 
 ## Traffic Signs
 
@@ -48,4 +56,8 @@ The following table shows the different possible attributes as well as some impl
 ### Related files
 
 TODO: when the code is on github link the necessary files
+
+## Traffic Lights
+
+TODO: add when implemented
 
