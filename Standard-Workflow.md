@@ -9,11 +9,14 @@ The config folder can be found under (/bin/configs) and contains a set of (ready
 (While a short explanation of each config is given below, further information is linked and included in this wiki.)
 
 ### SceneryConfiguration.xodr
-The (sceneryconfiguration.xodr?) is a representation of a given road network in the [OpenDRIVE](https://www.asam.net/standards/detail/opendrive/) format. The framework supports [Open Drive Standard 1.4](https://www.asam.net/standards/detail/opendrive/older/), although there are some aspects that are not being modelled. 
+The (sceneryconfiguration.xodr?) contains a representation of a given road network in the [OpenDRIVE](https://www.asam.net/standards/detail/opendrive/) format. The framework supports [Open Drive Standard 1.4](https://www.asam.net/standards/detail/opendrive/older/), although there are some aspects that are not being modelled. 
 
 see: [clickbait](OpenDrive-file-format)
 
 ### Scenario.xosc
+The (Scenario.xosc?) contains information regarding the dynamic components of a simulation, particularly vehicles and pedestrians.
+
+see: [rickroll](Open-Scenario-File-Format)
 
 ### systemConfigBlueprint.xml
 
