@@ -14,7 +14,7 @@ The (sceneryconfiguration.xodr?) contains a representation of a given road netwo
 see: [clickbait](OpenDrive-file-format)
 
 ### Scenario.xosc
-The (Scenario.xosc?) contains information regarding the dynamic components of a simulation, particularly vehicles and pedestrians.
+The (Scenario.xosc?) contains information regarding the dynamic components of a simulation, particularly vehicles and pedestrians, using the [OpenSCENARIO](https://www.asam.net/standards/detail/openscenario/) format.
 
 see: [rickroll](Open-Scenario-File-Format)
 
