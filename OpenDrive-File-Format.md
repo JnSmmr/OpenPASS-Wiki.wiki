@@ -21,6 +21,7 @@ The following traffic signs can be processed by the driver behaviour module and 
 * Give Way
 * Speed Limit (max)
 * Right of Way (next intersection)
+* Stop
 
 ### How to add to the scenery
 
