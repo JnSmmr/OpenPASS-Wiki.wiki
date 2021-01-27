@@ -71,7 +71,7 @@ see: [slaveConfig](slaveConfig)
 # Execution and Results
 
 
-While running, the `simulationOutput.xml` is created and placed in the `/bin/results` directory. 
+While the siumlation is running, the `simulationOutput.xml` is created and placed in the `/bin/results` directory. 
 It contains information about:
 
 
