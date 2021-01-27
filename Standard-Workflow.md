@@ -9,7 +9,11 @@ Before the framework can be compiled, several dependencies have to be installed:
 * Google Test / Google Mock (ideally 1.10 or newer)
 * Modeon FMILibrary 2.0.3   TODO: brauchen wir das? (if Algorithm_FmuWrapper is to be used)
 
-For a detailed description, see our [Installation](Installation) page or see the core framework's installation guide: [openPASS / World_OSI](https://openpass.eclipse.org/resources/osi_world_setup_guide.pdf)
+### Compiling openPASS using qmake
+After these requirements have been met, the `EXTRA_LIB_PATH` and `EXTRA_INCLUDE_PATH` variables in `sim/defaults.pri` may be changed to the current location of the `thirdParty/lib` and `thirdParty/include` directory. The `OpenPASS_OSI_UseCase.pro` project can now be built.
+Alternatively, a compilation using CMake is possible.
+
+For a more detailed description, see our [Installation](Installation) page or see the core framework's installation guide: [openPASS / World_OSI](https://openpass.eclipse.org/resources/osi_world_setup_guide.pdf)
 
 
 # Editing the config files
