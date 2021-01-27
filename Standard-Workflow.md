@@ -1,6 +1,6 @@
 # Getting started ||  Setup
 For setting up the siumlation framework, several steps have to be taken into account. 
-Before the framework can be compiled, following dependencies have to be installed:
+Before the framework can be compiled, the following dependencies have to be installed:
 * MinGW gcc environment
 * CMake, (ideally Version 3.9.4)
 * Google Protobuf (any version)
