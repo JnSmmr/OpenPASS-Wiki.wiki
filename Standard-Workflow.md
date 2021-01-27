@@ -69,3 +69,11 @@ The `slaveConfig.xml` file defines core values of the simulation, most notably s
 see: [slaveConfig](slaveConfig)
 
 # Execution and Results
+
+
+While running, the `simulationOutput.xml` is created and placed in the `/bin/results` directory. 
+It contains information about:
+
+
+
+Using further third-party software, such as [vincents geiler shit]() or [was auch immer]() the simulation output can be used to generate a graphic representation of the results. 
