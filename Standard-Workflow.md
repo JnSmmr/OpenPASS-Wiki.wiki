@@ -73,6 +73,9 @@ see: [slaveConfig](slaveConfig)
 
 While the siumlation is running, the `simulationOutput.xml` is created and placed in the `/bin/results` directory. 
 It contains information about:
+* Important Events and Metadata
+* Agents and their stopping points
+* For every timestep in the simulation: Information like position, heading, lights... for every agent present
 
 
 
