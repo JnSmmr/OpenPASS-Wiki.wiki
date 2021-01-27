@@ -29,6 +29,8 @@ Defines models for different types of vehicles in OpenSCENARIO format.
 ### ProfilesCatalog.xml
 
 ### Trajectory.xml
+Trajectory.xml is not used in this simulation framework, thus its contents do not matter. Thus, it could be a required input, so it should just be left as it is. 
+TODO: what the f**k 
 
 ### slaveConfig.xml
 The slaveConfig.xml file defines core values of the simulation, most notably specifying other files and libraries that need to be imported and default traffic and environment values.
