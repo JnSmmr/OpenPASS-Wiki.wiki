@@ -1,5 +1,5 @@
 # Getting started ||  Setup
-For setting up the siumlation framework, several steps have to be taken into account. (" ") For a detailed description, see our [Installation](Istallation) page or visit
+For setting up the siumlation framework, several steps have to be taken into account. (" ") For a detailed description, see our [Installation](Installation) page or visit
 
 
 # Editing the config files
