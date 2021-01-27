@@ -1,1 +1,1 @@
-SysConfigBlueprint
+The _systemConfigBlueprint.xml_ defines which modules the OpenPass framework should load on start. It also declares any channels for information exchange between the different modules. A basic file is provided in the repository and this file does not need to be modified unless additional modules are added or existing ones are changed with regard to their inputs. For more documentation on channels and modules please refer to the official [OpenPass Documentation](https://openpass.eclipse.org/resources/#documentation).
