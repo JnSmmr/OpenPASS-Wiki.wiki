@@ -1,4 +1,5 @@
 [HOME](Home)
+[Installation(Installation)
 
 ### Workflow
 
