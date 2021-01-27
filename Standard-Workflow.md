@@ -9,6 +9,23 @@ Before the framework can be compiled, the following dependencies have to be inst
 * Google Test / Google Mock (ideally 1.10 or newer)
 * Modeon FMILibrary 2.0.3   TODO: brauchen wir das? (if Algorithm_FmuWrapper is to be used)
 
+These third-party libraries have to be copied to the directory, where `OpenPassSlave.exe` is located: 
+
+From the `OpenPASS/thirdParty/lib` directory: 
+* `libprotobuf.dll`
+* `libopen_simulation_interface.dll`
+* `libfmilib_shared.dll`
+
+From the Qt installation directory:
+* `Qt5Xml.dll`
+* `Qt5Core.dl`
+
+From MinGW install dircetory:
+* `libwinpthread-1.dll`
+* `libstdc++-6.dll`
+* `libgcc_s_seh-1.dll`
+
+
 ### Compiling openPASS using qmake
 After these requirements have been met, the `EXTRA_LIB_PATH` and `EXTRA_INCLUDE_PATH` variables in `sim/defaults.pri` may have to be changed to the current location of the `thirdParty/lib` and `thirdParty/include` directory. The `OpenPASS_OSI_UseCase.pro` project can now be built.
 Alternatively, a compilation using CMake is possible.
