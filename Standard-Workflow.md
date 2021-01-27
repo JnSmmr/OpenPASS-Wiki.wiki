@@ -1,5 +1,5 @@
 # Getting started ||  Setup
-For setting up the siumlation framework, several steps have to be taken into account. (" ") For a detailed description, see our [Installation](Installation) page or visit
+For setting up the siumlation framework, several steps have to be taken into account. (" ") For a detailed description, see our [Installation](Installation) page or see the core framework's installation guide: [openPASS / World_OSI](https://openpass.eclipse.org/resources/osi_world_setup_guide.pdf)
 
 
 # Editing the config files
