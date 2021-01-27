@@ -11,12 +11,12 @@ Before the framework can be compiled, the following dependencies have to be inst
 
 These third-party libraries have to be copied to the directory, where `OpenPassSlave.exe` is located: 
 
-From the `OpenPASS/thirdParty/lib` directory: 
+From `OpenPASS/thirdParty/lib` directory: 
 * `libprotobuf.dll`
 * `libopen_simulation_interface.dll`
 * `libfmilib_shared.dll`
 
-From the Qt installation directory:
+From Qt installation directory:
 * `Qt5Xml.dll`
 * `Qt5Core.dl`
 
