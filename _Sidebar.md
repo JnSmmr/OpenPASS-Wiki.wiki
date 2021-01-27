@@ -11,3 +11,4 @@
 * [OpenDrive](OpenDrive-File-Format)
 * [OpenScenario](OpenScenario-File-Format)
 * [System Configuration Blueprint](System-Configuration-Blueprint)
+* [slaveConfig](slaveConfig)
