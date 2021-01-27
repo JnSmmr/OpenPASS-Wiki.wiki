@@ -10,7 +10,7 @@ Before the framework can be compiled, the following dependencies have to be inst
 * Modeon FMILibrary 2.0.3   TODO: brauchen wir das? (if Algorithm_FmuWrapper is to be used)
 
 ### Compiling openPASS using qmake
-After these requirements have been met, the `EXTRA_LIB_PATH` and `EXTRA_INCLUDE_PATH` variables in `sim/defaults.pri` may be changed to the current location of the `thirdParty/lib` and `thirdParty/include` directory. The `OpenPASS_OSI_UseCase.pro` project can now be built.
+After these requirements have been met, the `EXTRA_LIB_PATH` and `EXTRA_INCLUDE_PATH` variables in `sim/defaults.pri` may have to be changed to the current location of the `thirdParty/lib` and `thirdParty/include` directory. The `OpenPASS_OSI_UseCase.pro` project can now be built.
 Alternatively, a compilation using CMake is possible.
 
 The [Installation](Installation) page contains a more detailed description of the necessary setup steps. The core framework's installation guide can also provide valuable information: [openPASS / World_OSI](https://openpass.eclipse.org/resources/osi_world_setup_guide.pdf)
