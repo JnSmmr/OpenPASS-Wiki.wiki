@@ -31,7 +31,7 @@ Defines models for different types of vehicles in OpenSCENARIO format.
 ### Trajectory.xml
 
 ### slaveConfig.xml
-This config file defines core values of the simulation, most notably specifying other files and libraries that will be imported and default traffic and environment values. 
+The slaveConfig.xml file defines core values of the simulation, most notably specifying other files and libraries that need to be imported and default traffic and environment values.
 
 see: [slaveConfig](slaveConfig)
 
