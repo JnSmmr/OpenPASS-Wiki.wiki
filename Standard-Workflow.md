@@ -1,5 +1,15 @@
 # Getting started ||  Setup
-For setting up the siumlation framework, several steps have to be taken into account. (" ") For a detailed description, see our [Installation](Installation) page or see the core framework's installation guide: [openPASS / World_OSI](https://openpass.eclipse.org/resources/osi_world_setup_guide.pdf)
+For setting up the siumlation framework, several steps have to be taken into account. 
+Before the framework can be compiled, several dependencies have to be installed:
+* MinGW gcc environment
+* CMake, (ideally Version 3.9.4)
+* Google Protobuf (any version)
+* Open Simulation Interface 3.2.0
+* boost library (Version 1.72 or newer)
+* Google Test / Google Mock (ideally 1.10 or newer)
+* Modeon FMILibrary 2.0.3   TODO: brauchen wir das? (if Algorithm_FmuWrapper is to be used)
+
+For a detailed description, see our [Installation](Installation) page or see the core framework's installation guide: [openPASS / World_OSI](https://openpass.eclipse.org/resources/osi_world_setup_guide.pdf)
 
 
 # Editing the config files
