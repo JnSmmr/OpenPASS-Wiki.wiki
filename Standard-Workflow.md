@@ -16,7 +16,7 @@ see: [clickbait](OpenDrive-file-format)
 ### Scenario.xosc
 The (Scenario.xosc?) contains information regarding the dynamic components of a simulation, particularly vehicles and pedestrians, using the [OpenSCENARIO](https://www.asam.net/standards/detail/openscenario/) format.
 
-see: [rickroll](Open-Scenario-File-Format)
+see: [OpenScenario](Open-Scenario-File-Format)
 
 ### PedestrianModelsCatalog.xosc
 Defines models for different types of pedestrians in OpenSCENARIO format.
