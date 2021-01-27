@@ -9,12 +9,12 @@ The config folder can be found under (/bin/configs) and contains a set of (ready
 (While a short explanation of each config is given below, further information is linked and included in this wiki.)
 
 ### SceneryConfiguration.xodr
-The (sceneryconfiguration.xodr?) contains a representation of a given road network in the [OpenDRIVE](https://www.asam.net/standards/detail/opendrive/) format. The framework supports [Open Drive Standard 1.4](https://www.asam.net/standards/detail/opendrive/older/), although there are some aspects that are not being modelled. 
+The _sceneryconfiguration.xodr_ contains a representation of a given road network in the [OpenDRIVE](https://www.asam.net/standards/detail/opendrive/) format. The framework supports [Open Drive Standard 1.4](https://www.asam.net/standards/detail/opendrive/older/), although there are some aspects that are not being modelled. 
 
 see: [OpenDrive](OpenDrive-file-format)
 
 ### Scenario.xosc
-The (Scenario.xosc?) contains information regarding the dynamic components of a simulation, particularly vehicles and pedestrians, using the [OpenSCENARIO](https://www.asam.net/standards/detail/openscenario/) format.
+The _Scenario.xosc_ contains information regarding the dynamic components of a simulation, particularly vehicles and pedestrians, using the [OpenSCENARIO](https://www.asam.net/standards/detail/openscenario/) format.
 
 see: [OpenScenario](Open-Scenario-File-Format)
 
@@ -29,11 +29,11 @@ Defines models for different types of vehicles in OpenSCENARIO format.
 ### ProfilesCatalog.xml
 
 ### Trajectory.xml
-Trajectory.xml is not used in this simulation framework, thus its contents do not matter. Thus, it could be a required input, so it should just be left as it is. 
+_Trajectory.xml_ is not used in this simulation framework, thus its contents do not matter. However, it could be a required input, so it should just be left as it is. 
 TODO: what the f**k 
 
 ### slaveConfig.xml
-The slaveConfig.xml file defines core values of the simulation, most notably specifying other files and libraries that need to be imported and default traffic and environment values.
+The _slaveConfig.xml_ file defines core values of the simulation, most notably specifying other files and libraries that need to be imported and default traffic and environment values.
 
 see: [slaveConfig](slaveConfig)
 
