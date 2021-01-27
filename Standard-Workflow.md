@@ -77,3 +77,5 @@ It contains information about:
 
 
 Using further third-party software, such as [vincents geiler shit]() or [was auch immer]() the simulation output can be used to generate a graphic representation of the results. 
+
+A more detailed overview on the `simulationOutput.xml` and its contains can be found here: [Simulation Output](Simulation-Output)
