@@ -1,9 +1,9 @@
 [HOME](Home) <br>
-[Installation](Installation)
+
 
 ### Workflow
 
-* Installation
+* [Installation](Installation)
 * [Standard Simulation Workflow](Standard-Workflow)
 
 ### Configuration Files
