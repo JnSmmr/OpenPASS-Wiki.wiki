@@ -32,4 +32,4 @@ Defines models for different types of vehicles in OpenSCENARIO format.
 
 ### slaveConfig.xml
 
-# Results
+# Execution and Results
