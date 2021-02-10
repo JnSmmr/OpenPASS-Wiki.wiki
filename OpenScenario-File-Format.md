@@ -1,1 +1,1 @@
-OpenScenario
+OpenScenario `.xosc`files are are used to define the dynamic aspects of the simulation. 
