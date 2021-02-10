@@ -1,4 +1,4 @@
-OpenDrive <.xodr> files are used in the simulation to define the road network and other static objects in the scene. The core framework supports the [OpenDrive Standard 1.4](https://www.asam.net/standards/detail/opendrive/older/) to some degree. The current specification can be seen on the [original website](https://www.asam.net/standards/detail/opendrive/).
+OpenDrive `.xod` files are used in the simulation to define the road network and other static objects in the scene. The core framework supports the [OpenDrive Standard 1.4](https://www.asam.net/standards/detail/opendrive/older/) to some degree. The current specification can be seen on the [original website](https://www.asam.net/standards/detail/opendrive/).
 
 # Table of Contents
 
