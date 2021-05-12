@@ -50,7 +50,8 @@ With cmake and protobuf prepared and the OSI project source and pull request (se
 -DProtobuf_LIBRARIES=C:/OpenPASS/thirdParty/lib ..`  
 
 * 3. Add linker flags for protobuf  
-Edit the file `C:\OpenPASS\thirdParty\source\open-simulation-interface\build\CMakeFiles\open_simulation_interface.dir\linklibs.rsp`
+Edit the file `C:\OpenPASS\thirdParty\source\open-simulation-interface\build\CMakeFiles\open_simulation_interface.dir\linklibs.rsp`  
+Add `"-LC:/OpenPASS/thirdParty/lib -lprotobuf"` to the end of the line.
 
 ## 
 
