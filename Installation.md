@@ -37,8 +37,20 @@ Version 3.6.1 is used as an example although other versions should work out fine
  b. Copy `libprotobuf.dll` from subfolder `bin` to `lib`.  
 
 ## World_OSI
+With cmake and protobuf prepared and the OSI project source and pull request (see above) at hand, the Open Simulation Interface can be compiled.  
+* 1. Create a build directory   
+`> mkdir build`  
+`> cd build`  
 
+* 2. Run CMake. Please pay attention to change the given directories if necessary.  
+`> cmake -G "MnGW Makefiles" -DCMAKE_ BUILD_TYPE=Release   
+-DCMAKE_INSTALL_PREFIX=C:/OpenPASS/thirdParty   
+-DProtobuf_INCLUDE_DIR=C:/OpenPASS/thirdParty/include   
+-DProtobuf_PROTOC_EXECUTABLE=C:/OpenPASS/thirdParty/bin/protoc.exe  
+-DProtobuf_LIBRARIES=C:/OpenPASS/thirdParty/lib ..`  
 
+* 3. Add linker flags for protobuf  
+Edit the file `C:\OpenPASS\thirdParty\source\open-simulation-onterface\build\CMakeFiles\open_simulation_interface.dir\linklibs.rsk`
 
 ## 
 
