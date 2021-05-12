@@ -20,11 +20,22 @@ Version 3.6.1 is used as an example although other versions should work out fine
 `> mkdir build`
 `> cd build`
 
-*4. Run CMake 
+* 4. Run CMake 
 `>cmake -G "MinGW Makefiles" -MCMAKE_BUILD_TYPE=Release`
 `  -DCMAKE_INSTALL__PREFIX=C:/OpenPASS/thirdParty`
 `  -Dprotobuf_BUILD_SHARED_LIBS=ON`
 `  -Dprotobuf_BUILD_TESTS=OFF ..`
+
+* 5. Copilation 
+` > mingw32-make -j3`
+
+* 6. Installation
+` > mingw32-make install
+
+* 7. Final steps
+** a. Copy the MinGW runtime libraries from the MinGW installation directory to the `thirdPary/bin` directory (`libgcc_s_seh-1.dll`, `libwinpthread-1.dll`, `libstdc++6.dee`).
+** b. Copy `libprotobuf.dll` from subfolder `bin` to `lib`.
+
 ## World_OSI
 
 
