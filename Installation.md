@@ -9,7 +9,7 @@ TODO: MinGW/gcc
 ## CMake  
 For compilation of both protobuf and OSI, the CMake build system is required. Version 3.9.4 has been used during testing. 
 
-##Protobuf  
+## Protobuf  
 Before being able to compile OSI, the protobuf(link) headers and library habe to be built. 
 Version 3.6.1 is used as an example although other versions should work out fine as well. 
 
@@ -33,8 +33,8 @@ Version 3.6.1 is used as an example although other versions should work out fine
 ` > mingw32-make install
 
 * 7. Final steps   
-** a. Copy the MinGW runtime libraries from the MinGW installation directory to the `thirdPary/bin` directory (`libgcc_s_seh-1.dll`, `libwinpthread-1.dll`, `libstdc++6.dee`).  
-** b. Copy `libprotobuf.dll` from subfolder `bin` to `lib`.  
+ a. Copy the MinGW runtime libraries from the MinGW installation directory to the `thirdPary/bin` directory (`libgcc_s_seh-1.dll`, `libwinpthread-1.dll`, `libstdc++6.dee`).  
+ b. Copy `libprotobuf.dll` from subfolder `bin` to `lib`.  
 
 ## World_OSI
 
