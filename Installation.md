@@ -14,6 +14,11 @@ Before being able to compile OSI, the protobuf(link) headers and library habe to
 Version 3.6.1 is used as an example although other versions should work out fine as well. 
 
 * 1. Download `protobuf-cpp-3.6.1.zip` and extract to the `C:\OpenPASS\thirdParty\sources` please adapt to the path of your `OpenPASS` folder. 
+* 2. Open a CMD with MinGW from the extraction directory (`C:\OpenPASS\thirdParty\sources`)
+* 3. Create the build directory 
+`> cd cmake`
+`> mkdir build`
+`> cd build`
 
 ## World_OSI
 
