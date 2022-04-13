@@ -28,6 +28,6 @@ While () wiki OpenPASS already gives good insight into the parent project, the s
 
 This work has been created by the Christian Siebke research group at the IAD (Institut für Automobiltechnik Dresden)
 
-_Link zur Website_ 
+https://driver-model.de/ 
 
 _ Logo_
