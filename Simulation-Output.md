@@ -7,8 +7,8 @@ In contains:
 ### Conflict Points
 
 ### Samples
-A sample for every timestep holds time-sensitive information about all agents at that specific simulation time. The sample's structure is specified in the `<header>` above, concatenating the same pattern for every agent: 
---> Grafik einfügen mit farblicher Verdeutlichung der Bedeutung der einzelnen Teile eines Beispiels
+A sample for every timestep holds time-sensitive information about all agents at that specific simulation time. The sample's structure is specified in the `<header>` above, concatenating the same pattern for every agent:   
+--> TODO: Grafik einfügen mit farblicher Verdeutlichung der Bedeutung der einzelnen Teile eines Beispiels
 
 
 
