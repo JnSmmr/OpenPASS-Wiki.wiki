@@ -22,6 +22,6 @@ A sample for every timestep holds time-sensitive information about all agents at
 
 ## Further Use
 The output file DReaM delivers can be analyzed in terms of important events and metadata, e.g. when creating a critical situation possibly leading to a crash in certain circumstances. To further enhance the means of result evaluation, it can be useful to generate a graphic representation of the results, combined with the general `simulationOutput.xml` file to create a comprehensive and clear representation of rather complex traffic situations.  
-The usage of [Vincents wundervolle Visualization]() is recommended, as it has been developed in close proximity to DReaM thus being optimized to provide an accurate representation.  
+The usage of [Vincents wundervolle Visualization]() is recommended, as it has been developed in close proximity to DReaM, thus being optimized to provide an accurate representation.  
 
 TODO: example xml
