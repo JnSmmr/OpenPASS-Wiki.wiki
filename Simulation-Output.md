@@ -9,7 +9,6 @@ The stopping points are represented in the format (TODO)
 Each conflict point is represented by the participating road's and intersection's OpenDrive RoadId and OpenDrive LaneId.   
 Brought to an example, this looks the following:  
 `<ConflictPoint currentOdRoadId="7" currentOdLaneId="-1" intersecOdRoadId="0" intersecOdLaneId="-1" startX="7.08261" startY="91.86857" endX="-1.296002" endY="91.879748"/>`  
-Each conflict point is represented by the participating road's and intersection's OpenDrive RoadId and OpenDrive LaneId.
 
 ### Samples
 A sample for every timestep holds time-sensitive information about all agents at that specific simulation time. The sample's structure is specified in the `<header>` above, concatenating the same pattern for every agent:   
