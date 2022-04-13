@@ -1,4 +1,4 @@
-The *D*river *Rea*ction *M*odel is built from several main components that work together to best simulate the behaviour and specific reactions of a human driver inside the simulation framework. The following should give a good overview about the different parts of the module as well as how they interact.
+The **D**river **Rea**ction **M**odel is built from several main components that work together to best simulate the behaviour and specific reactions of a human driver inside the simulation framework. The following should give a good overview about the different parts of the module as well as how they interact.
 
 # Table of Contents
 
