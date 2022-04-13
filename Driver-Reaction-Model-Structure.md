@@ -1,16 +1,4 @@
-The **D**river **Rea**ction **M**odel is built from several main components that work together to best simulate the behaviour and specific reactions of a human driver inside the simulation framework. The following should give a good overview about the different parts of the module as well as how they interact.
-
-# Table of Contents
-
-* [Interpreters](#interpreters)
-    - [Collision Interpreter](#collision-interpreter)
-    - [Crossing Info Interpreter](#crossing-info-interpreter)
-    - [Following Interpreter](#following-interpreter)
-    - [Right of Way Interpreter](#right-of-way-interpreter)
-    - [World Interpreter](#world-interpreter)
-* [Gaze Movement](#gaze-movement)
-* [Action Decision](#action-decision)
-* [Navigation](#navigation)
+The **D**river **Rea**ction **M**odel is built from several components that work together to best simulate the behaviour and specific reactions of a human driver inside the simulation framework. The following should give a good overview about the different parts of the module as well as how they interact.
 
 # DReaM Modules
 
@@ -33,3 +21,7 @@ The **D**river **Rea**ction **M**odel is built from several main components that
 ## Navigation
 
 ## CognitiveMap
+
+## TrafficSignMemory
+
+# A simplified walk-through through the simulation
