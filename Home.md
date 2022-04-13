@@ -14,7 +14,7 @@ While the [OpenPASS documentation](https://www.eclipse.org/simopenpass/content/h
 ### Workflow and Structure
 - [Installation](Installation)
 - [Simulation Workflow(Standard-Simulation-Workflow)
-- [Driver Reaction Model Structure](Driver-Behaviour-Model-Workflow)
+- [Driver Reaction Model Structure](Driver-Reaction-Model-Structure)
 ### Configuration Files
 - [OpenDrive](OpenDrive)
 - [OpenScenario](OpenScenario)
