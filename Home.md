@@ -21,7 +21,7 @@ While the [OpenPASS documentation](https://www.eclipse.org/simopenpass/content/h
 - [System Config Blueprint](System-Configuration-Blueprint)
 - [Slave Configuartion](Slvave-Configuration)
 ### Output Files
-- [Simulation Output](Simulation-Output)
+- [DReaM Simulation Output](Simulation-Output)
 
 ## Version history? Patch notes?
 
