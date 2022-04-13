@@ -68,14 +68,16 @@ see: [slaveConfig](slaveConfig)
 # Execution and Results
 
 
-While the siumlation is running, the `simulationOutput.xml` is created and placed in the `/bin/results` directory. 
-It contains information about:
-* Important Events and Metadata
+While the siumlation is running, the `simulationOutput.xml` is created by the OpenPASS framework.  
+In addition to that, data and information that result from the DReaM Module are collected and written to `DReaMOutput.xml`.  
+Both files and placed in the `/bin/results` directory.
+The latter contains information about:
 * Agents and their stopping points
-* For every timestep in the simulation: Information like position, heading, lights... for every agent present
+* Possible Conflict Points
+* For every timestep in the simulation: Information about e.g. visible entities, crossing phases... for every agent present
 
 
 
-Using further third-party software, such as [vincents geiler stuff]() or [was auch immer](), the simulation output can be used to generate a graphic representation of the results. 
+Using further third-party software, such as [vincents schöner stuff](), the simulation output can be used to generate a graphic representation of the results. 
 
-A more detailed overview on the `simulationOutput.xml` and its contains can be found here: [Simulation Output](Simulation-Output)
+A more detailed overview on the `simulationOutput.xml` and its contents can be found here: [Simulation Output](Simulation-Output)
