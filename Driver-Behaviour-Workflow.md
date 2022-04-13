@@ -12,20 +12,24 @@ The 'Driver Behaviour Module' is the main part in this fork of the OpenPass proj
 * [Action Decision](#action-decision)
 * [Navigation](#navigation)
 
-# Interpreters
+# DReaM Modules
 
-## Collision Interpreter
+## Interpreters
 
-## Crossing Info Interpreter
+### Collision Interpreter
 
-## Following Interpreter
+### Crossing Info Interpreter
 
-## Right of Way Interpreter
+### Following Interpreter
 
-## World Interpreter
+### Right of Way Interpreter
 
-# Gaze Movement
+### World Interpreter
 
-# Action Decision
+## Gaze Movement
 
-# Navigation
+## Action Decision
+
+## Navigation
+
+## CognitiveMap
