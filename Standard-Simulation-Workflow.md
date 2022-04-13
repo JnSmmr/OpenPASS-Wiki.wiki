@@ -35,9 +35,7 @@ The [Installation](Installation) page contains a more detailed description of th
 
 # Editing the config files
 After finishing the starting setup, you will want to edit or replace the preset configuration files. 
-The config folder can be found under (/bin/configs) and contains a set of (ready to use?) configurations. 
-(In order for OpenPASS to compile, all of them must be present and (syntactically ?) correct.)
-(While a short explanation of each config is given below, further information is linked and included in this wiki.)
+The config folder can be found under `/bin/core/configs` and contains all configuration files needed by the core simulation framework and the DReaM extension. Given below is a brief explanation of every configuration file and its meaning, further information is linked and included in this wiki.
 
 ### SceneryConfiguration.xodr
 The `sceneryconfiguration.xodr` contains a representation of a given road network in the [OpenDRIVE](https://www.asam.net/standards/detail/opendrive/) format. The framework supports [Open Drive Standard 1.4](https://www.asam.net/standards/detail/opendrive/older/), although there are some aspects that are not being modelled. 
