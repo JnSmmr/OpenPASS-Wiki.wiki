@@ -7,7 +7,8 @@ The stopping points are represented in the format (TODO)
 
 ### Conflict Points
 Each conflict point is represented by the participating road's and intersection's OpenDrive RoadId and OpenDrive LaneId.   
-Brought to an example, this looks the following:  
+Brought to an example, this looks the following: 
+   
 `<ConflictPoint currentOdRoadId="7" currentOdLaneId="-1" intersecOdRoadId="0" intersecOdLaneId="-1" startX="7.08261" startY="91.86857" endX="-1.296002" endY="91.879748"/>`  
 
 ### Samples
