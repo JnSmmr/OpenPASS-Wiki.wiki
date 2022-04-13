@@ -13,8 +13,10 @@ Brought to an example, this looks the following:
 
 ### Samples
 A sample for every timestep holds time-sensitive information about all agents at that specific simulation time. The sample's structure is specified in the `<header>` above, concatenating the same pattern for every agent:   
---> TODO: Grafik einfügen mit farblicher Verdeutlichung der Bedeutung der einzelnen Teile eines Beispiels
+--> TODO: Grafik einfügen mit farblicher Verdeutlichung der Bedeutung der einzelnen Teile eines Beispiels, kein Element leer
 
-
+-> contains information about the agent's GazeState
+-> Other Agents the agent has or had some interaction with, identified by their AgentId as well as TODO: tree doubles?!?
+-> Information about the agent's crossing behaviour. If the agent is currently not in any crossing process, this is `NA,Exit`
 
 TODO: example xml
