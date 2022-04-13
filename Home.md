@@ -11,10 +11,10 @@ Same as it's parent project, the goal of DReaM is presenting a mean of creating 
 
 While the [OpenPASS documentation](https://www.eclipse.org/simopenpass/content/html/index.html) already gives good insight into the parent project, the setup and workflow have to be customized for utilizing DReaM. Henceworth this wiki contains a comprehensive guide through additional requirements and results differing from the core framework. Most importantly it contains a detailed description of each necessary configuration as well as output file. It also displays the standard work steps from setting the simulation parameters to interpreting the simulation's results (TODO: HOW THIS??) and gives a brief insight into DReaM's modules and internal processes to facilitate an understanding of it's funktionality. 
 
-### Workflow
+### Workflow and Structure
 - [Installation](Installation)
-- [Standard Simulation Workflow](Standard-Simulation-Workflow)
-- [Driver Behaviour Module Workflow](Driver-Behaviour-Model-Workflow)
+- [Simulation Workflow(Standard-Simulation-Workflow)
+- [Driver Reaction Model Structure](Driver-Behaviour-Model-Workflow)
 ### Configuration Files
 - [OpenDrive](OpenDrive)
 - [OpenScenario](OpenScenario)
