@@ -26,7 +26,9 @@ The **D**river **Rea**ction **M**odel is built from several components that work
 
 ## A simplified walk-through through the simulation
 
-### Simulation Start-up
+### Simulation start up
 
 ### What happens every timestep?
 For reasons of clarity, a rough overview throughout a single agent's actions are considered.
+
+### Simulation finish off
