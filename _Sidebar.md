@@ -4,7 +4,7 @@
 
 * [Installation](Installation)
 * [Standard Simulation Workflow](Standard-Workflow)
-* [Driver Behaviour Module Workflow](Driver-Behaviour-Workflow)
+* [Driver Reaction Model Structure](Driver-Reaction-Model-Structure)
 
 ### Configuration Files
 
