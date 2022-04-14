@@ -60,10 +60,6 @@ The following table shows the different possible attributes as well as some impl
 
 TODO: when the code is on github link the necessary files
 
-## Traffic Lights
-
-Traffic Lights are not present in the core framework and are based on [OpenDrive 1.6](https://www.asam.net/index.php?eID=dumpFile&t=f&f=3495&token=56b15ffd9dfe23ad8f759523c806fc1f1a90a0e8).
-
 TODO: add when implemented
 
 # Noteworthy unsupported features
