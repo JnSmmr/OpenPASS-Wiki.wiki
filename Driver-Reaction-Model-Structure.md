@@ -19,6 +19,9 @@ The **D**river **Rea**ction **M**odel is built from several components that work
 ### Action Decision
 
 ### Navigation
+The navigation module uses information from the `WorldRepresentation` as well as the `Route` and `Waypoints` imported from the `scenario.xosc` file. With every timestep, an agent ...
+
+All necessary information for the navigation is 
 
 ### CognitiveMap
 
