@@ -2,9 +2,9 @@ Welcome to the OpenPASS-DReaM Wiki!
 
 ## Motivation and Goals
 
-This is a knowledge base about the DReaM extension to the OpenPASS framework.
+This wiki is a description as well as user guide about the DReaM extension to the OpenPASS framework. It aims to facilitate an understanding of both functionality and usability of DReaM.
 The **D**river **Rea**ction **M**odel - short **DReaM**, is an extension to the [OpenPASS](https://openpass.eclipse.org) simulation framework for complex traffic situations. 
-Same as it's parent project, the goal of DReaM is presenting a mean of creating and analyzing virtual simulations depicting traffic. This may deem inceasingly important due to the rising popularity of driver assistance systems and the automation of driving funtions, wich require testing especially towards safety concerns. While the OpenPASS framework presents a basis for running such simulations with user-given parameters, DReaM adds (TODO: good-looking description of the core goals and features of DReaM) 
+As a model working on the basis of OpenPASS simulations, the goal of DReaM is presenting a means of depicting a more realistic view on driver behaviour. This may deem increasingly important due to the rising popularity of driver assistance systems and the automation of driving functions, wich require testing especially towards safety concerns. While the OpenPASS framework presents a basis for running traffic simulations with user-given parameters, DReaM adds the possibility to depict the exact behaviour of the driver more precisely. This can be especially helpful for simulating accidents and how they could have been prevented. 
 
 
 ## Contents 
