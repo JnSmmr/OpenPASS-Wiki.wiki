@@ -1,11 +1,11 @@
 # Getting started ||  Setup
-For setting up the simulation framework, several steps have to be taken into account.  
-As they are well-documented on the [OpenPASS](https://openpass.eclipse.org/resources/#installation) website, they won't be explained further here.  
-When the simulation framework setup is finished and all required configuration files are present (and correct) in `core/bin/configs`, the DReaM module can be run, as it merely extends the framework and does not require any additional setup steps.
+When using the Driver Reaction Model module for OpenPASS simulations, it is a prerequisite to be able to carry out simulation runs on the OpenPASS framework.  
+As the steps for setting it up are well-documented on the [OpenPASS](https://openpass.eclipse.org/resources/#installation) website, they won't be explained further here.  
+When the simulation framework setup is finished and all required configuration files are present (and correct) in `core/bin/configs`, the DReaM module can be used, as it merely extends the framework and does not require any additional setup steps.
 
 # Editing the config files
 After finishing the starting setup, you will want to edit or replace the preset configuration files. 
-The config folder can be found under `/bin/core/configs` and contains all configuration files needed by the core simulation framework and the DReaM extension. Given below is a brief explanation of every configuration file and its meaning, further information is linked and included in this wiki.
+The configuration folder can be found under `/bin/core/configs` and contains all config files needed by the core simulation framework as well as DReaM. Given below is a brief explanation of every configuration file and its meaning, for the most important ones further information is linked and included in this wiki.
 
 ## OpenPASS configurations
 
