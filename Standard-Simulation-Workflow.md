@@ -1,6 +1,6 @@
 # Getting started ||  Setup
 For setting up the simulation framework, several steps have to be taken into account.  
-As they are well-documented on the [OpenPASS]https://openpass.eclipse.org/resources/#installation) website, they won't be explained further here.  
+As they are well-documented on the [OpenPASS](https://openpass.eclipse.org/resources/#installation) website, they won't be explained further here.  
 When the simulation framework setup is finished and all required configuration files are present (and correct) in `core/bin/configs`, the DReaM module can be run, as it merely extends the framework and does not require any additional setup steps.
 
 # Editing the config files
