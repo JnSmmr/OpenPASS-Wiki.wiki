@@ -43,7 +43,7 @@ see: [slaveConfig](slaveConfig)
 The `behaviour.xml` file is the main configuration for DReaM. As the name suggests, in it the behaviour of all simulated entities is defined. 
 This extends to (TODO: concrete contents)
 
-see: [Behaviour Config](System-Blueprint-Configuration)
+see: [Behaviour Configuration](Behaviour-Configuration)
 
 
 # Execution and Results
