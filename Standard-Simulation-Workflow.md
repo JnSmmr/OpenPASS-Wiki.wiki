@@ -1,37 +1,7 @@
 # Getting started ||  Setup
-For setting up the simulation framework, several steps have to be taken into account. 
-Before the framework can be compiled, the following dependencies have to be installed:
-* MinGW gcc environment
-* CMake, (ideally Version 3.9.4)
-* Google Protobuf (any version)
-* Open Simulation Interface 3.2.0
-* boost library (Version 1.72 or newer)
-* Google Test / Google Mock (ideally 1.10 or newer)
-* Modeon FMILibrary 2.0.3   TODO: brauchen wir das? (if Algorithm_FmuWrapper is to be used)
-
-These third-party libraries have to be copied to the directory, where `OpenPassSlave.exe` is located: 
-
-From `OpenPASS/thirdParty/lib` directory: 
-* `libprotobuf.dll`
-* `libopen_simulation_interface.dll`
-* `libfmilib_shared.dll`
-
-From Qt installation directory:
-* `Qt5Xml.dll`
-* `Qt5Core.dl`
-
-From MinGW install dircetory:
-* `libwinpthread-1.dll`
-* `libstdc++-6.dll`
-* `libgcc_s_seh-1.dll`
-
-
-### Compiling openPASS using qmake
-After these requirements have been met, the `EXTRA_LIB_PATH` and `EXTRA_INCLUDE_PATH` variables in `sim/defaults.pri` may have to be changed to the current location of the `thirdParty/lib` and `thirdParty/include` directory. The `OpenPASS_OSI_UseCase.pro` project can now be built.
-Alternatively, a compilation using CMake is possible.
-
-The [Installation](Installation) page contains a more detailed description of the necessary setup steps. The core framework's installation guide can also provide valuable information: [openPASS / World_OSI](https://openpass.eclipse.org/resources/osi_world_setup_guide.pdf)
-
+For setting up the simulation framework, several steps have to be taken into account.  
+As they are well-documented on the [OpenPASS]https://openpass.eclipse.org/resources/#installation) website, they won't be explained further here.  
+When the simulation framework setup is finished and all required configuration files are present (and correct) in `core/bin/configs`, the DReaM module can be run, as it merely extends the framework and does not require any additional setup steps.
 
 # Editing the config files
 After finishing the starting setup, you will want to edit or replace the preset configuration files. 
