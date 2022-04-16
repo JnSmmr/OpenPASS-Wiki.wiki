@@ -37,33 +37,39 @@ The [Installation](Installation) page contains a more detailed description of th
 After finishing the starting setup, you will want to edit or replace the preset configuration files. 
 The config folder can be found under `/bin/core/configs` and contains all configuration files needed by the core simulation framework and the DReaM extension. Given below is a brief explanation of every configuration file and its meaning, further information is linked and included in this wiki.
 
-### SceneryConfiguration.xodr
+### OpenPASS configurations
+
+#### SceneryConfiguration.xodr
 The `sceneryconfiguration.xodr` contains a representation of a given road network in the [OpenDRIVE](https://www.asam.net/standards/detail/opendrive/) format. The framework supports [Open Drive Standard 1.4](https://www.asam.net/standards/detail/opendrive/older/), although there are some aspects that are not being modelled. 
 
 see: [OpenDrive](OpenDrive-file-format)
 
-### Scenario.xosc
+#### Scenario.xosc
 The `Scenario.xosc` contains information regarding the dynamic components of a simulation, particularly vehicles and pedestrians, using the [OpenSCENARIO](https://www.asam.net/standards/detail/openscenario/) format.
 
 see: [OpenScenario](OpenScenario-File-Format)
 
-### PedestrianModelsCatalog.xosc
+#### PedestrianModelsCatalog.xosc
 Defines models for different types of pedestrians in OpenSCENARIO format.
 
-### VehicleModelsCatalog.xosc
+#### VehicleModelsCatalog.xosc
 Defines models for different types of vehicles in OpenSCENARIO format.
 
-### systemConfigBlueprint.xml
+#### systemConfigBlueprint.xml
 Modules that are to be imported and channels linking distinct modules are defined here. Unless further modules are added, no changes to the preset file are required. 
 
 see: [System Blueprint Config](System-Blueprint-Configuration)
 
-### ProfilesCatalog.xml
+#### ProfilesCatalog.xml
 
-### slaveConfig.xml
+#### slaveConfig.xml
 The `slaveConfig.xml` file defines core values of the simulation, most notably specifying other files and libraries that need to be imported and default traffic and environment values.
 
 see: [slaveConfig](slaveConfig)
+
+### Driver Reaction Model Configurations
+
+#### Behaviour Configuration
 
 # Execution and Results
 
