@@ -40,7 +40,7 @@ see: [slaveConfig](slaveConfig)
 ## Driver Reaction Model Configurations
 
 ### Behaviour Configuration
-The `behaviour.xml` file is the main configuration for DReaM. As the name suggests, in it the behaviour of all simulated entities is defined. 
+The `behaviour.xml` is the main configuration file for DReaM. As the name suggests, in it the behaviour of all simulated entities is defined. 
 This extends to (TODO: concrete contents)
 
 see: [Behaviour Configuration](Behaviour-Configuration)
