@@ -9,7 +9,7 @@ As a model working on the basis of OpenPASS simulations, the goal of DReaM is pr
 
 ## Contents 
 
-While the [OpenPASS documentation](https://www.eclipse.org/simopenpass/content/html/index.html) already gives good insight into the parent project, the setup and workflow have to be customized for utilizing DReaM. Henceworth this wiki contains a comprehensive guide through additional requirements and results differing from the core framework. Most importantly it contains a detailed description of each necessary configuration as well as output file. It also displays the standard work steps from setting the simulation parameters to interpreting the simulation's results and gives a brief insight into DReaM's modules and internal processes to facilitate an understanding of it's funktionality. 
+While the [OpenPASS documentation](https://www.eclipse.org/simopenpass/content/html/index.html) already gives good insight into the parent project and its setup, the workflow and set of configuration files have to be modified for utilizing DReaM. Henceworth this wiki contains a comprehensive guide through additional requirements and results added to the core framework. Most importantly it contains a detailed description of each configuration and output file exclusive to DReaM and a brief overview of the ones needed by OpenPASS. It also displays the standard work steps from setting the simulation parameters to interpreting the simulation's results and gives an insight into DReaM's modules and internal processes to facilitate an understanding of its functionality. 
 
 ### Workflow and Structure
 - [Installation](Installation)
