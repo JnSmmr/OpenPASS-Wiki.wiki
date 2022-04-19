@@ -27,16 +27,12 @@ Defines models for different types of pedestrians in OpenSCENARIO format.
 Defines models for different types of vehicles in OpenSCENARIO format.
 
 ### systemConfigBlueprint.xml
-Modules that are to be imported and channels linking distinct modules are defined here. Unless further modules are added, no changes to the preset file are required. 
-
-see: [System Blueprint Config](System-Blueprint-Configuration)
+Modules that are to be imported and channels linking distinct modules are defined here. Unless further modules are added, no changes to the present file are required. 
 
 ### ProfilesCatalog.xml
 
 ### Simulation Configuration
 The `simulationConfig.xml` file defines core values of the simulation, most notably specifying other files and libraries that need to be imported and default traffic and environment values.
-
-see: [slaveConfig](slaveConfig)
 
 ## Driver Reaction Model Configurations
 
