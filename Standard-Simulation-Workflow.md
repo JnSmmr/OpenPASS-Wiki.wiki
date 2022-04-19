@@ -20,14 +20,14 @@ The `Scenario.xosc` describes the dynamic components of a simulation, In particu
 Of special interest for DReaM are the routes each agent follows. As this poses specific requirements to the file's structure,
 see: [OpenScenario](OpenScenario-File-Format)
 
-### PedestrianModelsCatalog.xosc
-Defines models for different types of pedestrians in OpenSCENARIO format.
+### Pedestrian Models Catalog
+`PedestrianModelsCatalog.xosc` defines models for different types of pedestrians in OpenSCENARIO format.
 
-### VehicleModelsCatalog.xosc
-Defines models for different types of vehicles in OpenSCENARIO format.
+### Vehicle Models Catalog
+`VehicleModelsCatalog.xosc` defines models for different types of vehicles in OpenSCENARIO format.
 
-### systemConfigBlueprint.xml
-Modules that are to be imported and channels linking distinct modules are defined here. Unless further modules are added, no changes to the present file are required. 
+### System Config Blueprint
+Modules that are to be imported and channels linking distinct modules are defined in the `systemConfigBlueprint.xml`. Unless further modules are added, no changes to the present file are required. 
 
 ### Profiles Catalog
 The `ProfilesCatalog.xml` file contains a catalog with different profiles for traffic-rulesets, different types of vehicles and the general rules applying to them and some more specific car model informations that can be applied to the simulation's agents.
