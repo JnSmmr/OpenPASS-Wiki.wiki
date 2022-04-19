@@ -10,7 +10,6 @@
 
 * [OpenDrive](OpenDrive-File-Format)
 * [OpenScenario](OpenScenario-File-Format)
-* [Slave Configuration](Slave-Configuration)
 * [Behaviour Configuration](Behaviour-Configuration)
 
 ### Output Files 
