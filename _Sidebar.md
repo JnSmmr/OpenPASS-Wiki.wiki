@@ -13,5 +13,4 @@
 * [Behaviour Configuration](Behaviour-Configuration)
 
 ### Output Files 
-* Log Files?
 * [Simulation Output](Simulation-Output)
