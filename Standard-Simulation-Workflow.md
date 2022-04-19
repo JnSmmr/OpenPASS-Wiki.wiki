@@ -33,8 +33,8 @@ see: [System Blueprint Config](System-Blueprint-Configuration)
 
 ### ProfilesCatalog.xml
 
-### slaveConfig.xml
-The `slaveConfig.xml` file defines core values of the simulation, most notably specifying other files and libraries that need to be imported and default traffic and environment values.
+### Simulation Configuration
+The `simulationConfig.xml` file defines core values of the simulation, most notably specifying other files and libraries that need to be imported and default traffic and environment values.
 
 see: [slaveConfig](slaveConfig)
 
