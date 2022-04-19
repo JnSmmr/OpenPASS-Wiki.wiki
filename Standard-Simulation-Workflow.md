@@ -29,7 +29,8 @@ Defines models for different types of vehicles in OpenSCENARIO format.
 ### systemConfigBlueprint.xml
 Modules that are to be imported and channels linking distinct modules are defined here. Unless further modules are added, no changes to the present file are required. 
 
-### ProfilesCatalog.xml
+### Profiles Catalog
+The `ProfilesCatalog.xml` file contains a catalog with different profiles for traffic-rulesets, different types of vehicles and the general rules applying to them and some more specific car model informations that can be applied to the simulation's agents.
 
 ### Simulation Configuration
 The `simulationConfig.xml` file defines core values of the simulation, most notably specifying other files and libraries that need to be imported and default traffic and environment values.
