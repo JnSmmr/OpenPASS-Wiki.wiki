@@ -18,8 +18,6 @@ While the [OpenPASS documentation](https://www.eclipse.org/simopenpass/content/h
 ### Configuration Files
 - [OpenDrive](OpenDrive)
 - [OpenScenario](OpenScenario)
-- [System Config Blueprint](System-Configuration-Blueprint)
-- [Slave Configuartion](Slvave-Configuration)
 - [Behaviour Configuration](Behaviour-Configuration)
 ### Output Files
 - [DReaM Simulation Output](Simulation-Output)
