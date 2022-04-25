@@ -19,9 +19,7 @@ The **D**river **Rea**ction **M**odel is built from several components that work
 ### Action Decision
 
 ### Navigation
-The navigation module uses information from the `WorldRepresentation` as well as the `Route` and `Waypoints` imported from the `scenario.xosc` file. With every timestep, an agent ...
-
-All necessary information for the navigation is 
+Agents use their navigation module to determine their path in the simulated environment. Therefore it uses information from the `WorldRepresentation` as well as the `Route` and `Waypoints` imported from the `scenario.xosc` file. With every timestep, it is checked wether or not the current navigation goal is already set. If not, the shortest path to the next waypoint is calculated and an updated navigation decision is provided.
 
 ### CognitiveMap
 
