@@ -17,7 +17,7 @@ While the [OpenPASS documentation](https://www.eclipse.org/simopenpass/content/h
 - [Driver Reaction Model Structure](Driver-Reaction-Model-Structure)
 ### Configuration Files
 - [OpenDrive](OpenDrive)
-- [OpenScenario](OpenScenario)
+- [OpenScenario](OpenScenario-File-Format)
 - [Behaviour Configuration](Behaviour-Configuration)
 ### Output Files
 - [DReaM Simulation Output](Simulation-Output)
