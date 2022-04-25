@@ -1,5 +1,5 @@
 OpenScenario `.xosc` files are used to define the dynamic aspects of the simulation and in this case mainly utilized by the OpenPass framework functionalities to define agents and the rules they obliege.  
-The [ASAM OpenSCENARIO: User Guide](https://releases.asam.net/OpenSCENARIO/1.0.0/ASAM_OpenSCENARIO_BS-1-2_User-Guide_V1-0-0.html) gives a good overview over the file format and it's possibilities. 
+The [ASAM OpenSCENARIO: User Guide](https://releases.asam.net/OpenSCENARIO/1.0.0/ASAM_OpenSCENARIO_BS-1-2_User-Guide_V1-0-0.html) gives a good overview over the file format and all it's possibilities. 
 
 ### Particularities with DReaM
 
