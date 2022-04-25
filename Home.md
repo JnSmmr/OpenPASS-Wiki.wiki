@@ -29,4 +29,4 @@ This work has been created by the Christian Siebke research group at the IAD (In
 
 https://driver-model.de 
 
-![DReaM_Logo](Downloads/DReaMLogoUnofficial.png)
+![DReaM_Logo]()
