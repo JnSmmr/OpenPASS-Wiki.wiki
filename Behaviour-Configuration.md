@@ -10,14 +10,14 @@ The file is structured into three groups, namely `ActionDecision`, `CognitiveMap
 
 #### Example
 ```
-	<group name="CognitiveMap">
-		<set name="BehaviourParameters">
-			<entry type="parameter" name="memoryCapacity" value="7" />
-			<entry type="parameter" name="memorytime" value="5000" />
-			<entry type="distribution" name="initialPerceptionTime" mean="1.21" stdDeviation="0.63" min="0.65" max="1.95" />
-			<entry type="distribution" name="perceptionLatency" mean="0" stdDeviation="0" min="0" max="0" />
-		</set>
-	</group>
+<group name="CognitiveMap">
+  <set name="BehaviourParameters">
+    <entry type="parameter" name="memoryCapacity" value="7" />
+    <entry type="parameter" name="memorytime" value="5000" />
+    <entry type="distribution" name="initialPerceptionTime" mean="1.21" stdDeviation="0.63" min="0.65" max="1.95" />
+    <entry type="distribution" name="perceptionLatency" mean="0" stdDeviation="0" min="0" max="0" />
+  </set>
+</group>
 ```
 
 ### Gaze Movement
