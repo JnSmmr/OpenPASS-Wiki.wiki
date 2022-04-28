@@ -46,7 +46,7 @@ see: [Behaviour Configuration](Behaviour-Configuration)
 # Execution and Results
 
 
-While the siumlation is running, the `simulationOutput.xml` is created by the OpenPASS framework.  
+While the simulation is running, the `simulationOutput.xml` is created by the OpenPASS framework.  
 In addition to that, data and information that result from the DReaM Module are collected and written to `DReaMOutput.xml`.  
 Both files and placed in the `/bin/results` directory.
 The latter contains information about:
