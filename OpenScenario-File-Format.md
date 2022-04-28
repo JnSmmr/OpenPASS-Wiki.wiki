@@ -8,7 +8,7 @@ As the DReaM navigation module differs from the core framework's, some particula
 
 ### Route xml structure 
 
-The `Route` an agent will take is defined by one or multiple `Waypoint`s. The agent will drive from one to another until he reaches the last waypoint he is given. Those waypoints use a `Position` element, where the position should be specified with a Road identifier, in this case the same Id that is used for the target road in the `SceneryConfiguration.xodr` [OpenDRIVE](OpenDrive-File-Format) file. Optionally, a specific lane or road direction can be specified. When using the `RoadPosition` argument `t`, `-1` results in the right-most lane in road direction while `1` results in the left-most lane in road direction.  
+The `Route` an agent will take is defined by one or multiple `Waypoint`s. The agent will drive from one to another until he reaches the last waypoint he is given. Those waypoints use a `Position` element, where the position should be specified with a Road identifier, in this case the same Id that is used for the target road in the `SceneryConfiguration.xodr` [OpenDRIVE](OpenDrive-File-Format) file. Optionally, a specific lane or road direction can be specified. When using the `RoadPosition` argument `t`, `-1.0` results in the right-most lane in road direction while `1.0` results in the left-most lane in road direction.  
 Using either of these to specify a lane is, while not strictly necessary, strongly advised as problems could arise from a randomly chosen lane. 
 Furthermore, an `s` coordinate offset can be specified, if the waypoint should be located somewhere along the road instead of at it's beginning. This is especially useful when using a scenery with some rather long roads.  
 
@@ -23,7 +23,7 @@ Furthermore, an `s` coordinate offset can be specified, if the waypoint should b
       </Position>
     </Waypoint>
     <Waypoint>
-      <RoadPosition roadId="10" laneId="2" s="150"/>
+      <RoadPosition roadId="10" t="-1.0" s="150"/>
     </Waypoint>
   </Route>
 </AssignRouteAction>
