@@ -23,10 +23,11 @@ In an example, this looks the following:
 A sample for every timestep holds time-sensitive information about all agents at that specific simulation time. The sample's structure is specified in the `<header>` above, concatenating the same pattern for every agent:   
 --> TODO: Grafik einfügen mit farblicher Verdeutlichung der Bedeutung der einzelnen Teile eines Beispiels, kein Element leer
 
--> contains information about the agent's GazeState  
--> Other Agents the agent has or had some interaction with, identified by their AgentId as well as TODO: tree doubles?!?  
--> Information about the agent's crossing behaviour. If the agent is currently not in any crossing process, this is `NA,Exit`  
-* Describes the agent's vision in form of the X and Y coordinate of it's fixation point  
+It contains:   
+* Information about the agent's GazeState  
+* Other agents the agent has or had some interaction with, identified by their AgentId as well as TODO: three doubles?!?  
+* Information about the agent's crossing behaviour.   
+* The agent's vision in form of the X and Y coordinate of it's fixation point  
 
 ### Further Use
 The output file DReaM generates can be analyzed in terms of important events and metadata, e.g. when creating a critical situation possibly leading to a crash in certain circumstances. To further enhance the means of result evaluation, it can be useful to generate a graphic representation of the results, combined with the general `simulationOutput.xml` file to create a comprehensive and clear representation of rather complex traffic situations.  
