@@ -11,13 +11,12 @@ The configuration folder can be found under `/bin/core/configs` and contains all
 For a more detailed description of these configuration files and their contents, visit the [OpenPASS documentation](https://www.eclipse.org/simopenpass/content/html/user_guide/40_configs_in_depth.html) section about configs.
 
 ### Scenery Configuration
-The `sceneryconfiguration.xodr` contains a representation of a given road network in the [OpenDRIVE](https://www.asam.net/standards/detail/opendrive/) format. The framework supports [Open Drive Standard 1.4](https://www.asam.net/standards/detail/opendrive/older/), although there are some aspects that are not being modelled. 
-
+The `sceneryconfiguration.xodr` contains a representation of a given road network in the [OpenDRIVE](https://www.asam.net/standards/detail/opendrive/) format. The framework supports [Open Drive Standard 1.4](https://www.asam.net/standards/detail/opendrive/older/), although there are some aspects that are not being modelled.  
 see: [OpenDrive](OpenDrive-file-format)
 
 ### Scenario 
 The `Scenario.xosc` describes the dynamic components of a simulation, In particular vehicles, pedestrians and possibly other contributors of a simulation. It uses the [OpenSCENARIO](https://www.asam.net/standards/detail/openscenario/) format.  
-Of special interest for DReaM are the routes each agent follows. As this poses specific requirements to the file's structure,
+Of special interest for DReaM are the routes each agent follows. As this poses specific requirements to the file's structure,  
 see: [OpenScenario](OpenScenario-File-Format)
 
 ### Pedestrian Models Catalog
