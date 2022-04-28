@@ -35,4 +35,4 @@ For reasons of clarity, a rough overview throughout a single agent's actions are
 * 2
 * 3
 
-### Simulation finish off
+### Simulation finish 
