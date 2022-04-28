@@ -16,6 +16,7 @@ Furthermore, an `s` coordinate offset can be specified, if the waypoint should b
   </hi>  
 </test>  
 `
-TODO: Insert picture
+#### Example
+
  
 It is worth mentioning that OpenScenario offers a wide range of navigation options, e.g. defining multiple dynamic routing strategies or navigation via trajectories iststead of waypoints. However, a representation of the agents' navigation and route choices in the form of static routes and waypoints is clearly sufficient for the means of DReaM, they are not usable on the current version.
