@@ -36,3 +36,4 @@ For reasons of clarity, a rough overview throughout a single agent's actions are
 * 3
 
 ### Simulation finish 
+* Information stored in the `AgentStateRecorder` is written to `DReaMOutput.xml`
