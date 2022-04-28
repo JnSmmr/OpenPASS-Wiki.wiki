@@ -13,8 +13,8 @@ Using either of these to specify a lane is, while not strictly necessary, strong
 Furthermore, an `s` coordinate offset can be specified, if the waypoint should be located somewhere along the road instead of at it's beginning. This is especially useful when using a scenery with some rather long roads.  
 `
 <test>  
-  </hi>
-</test>
+  </hi>  
+</test>  
 `
 TODO: Insert picture
  
