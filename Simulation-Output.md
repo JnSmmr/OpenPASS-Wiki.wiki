@@ -11,6 +11,7 @@ The stopping points are represented in the following format, giving the concrete
 <StoppingPoints> 
   <StoppingPoint posX="10.0" posY="1.0" OdRoadId="1" OdLaneId="-1" type="Vehicle_Crossroad" >
 </StoppingPoints>
+```
 
 #### Conflict Points
 Each conflict point is represented by the participating road's and intersection's OpenDrive RoadId and OpenDrive LaneId, as well as the respective start and end coordinates, split in X and Y.   
