@@ -10,6 +10,7 @@
 
 * [OpenDrive](OpenDrive-File-Format)
 * [OpenScenario](OpenScenario-File-Format)
+* [ProfilesCatalog](Profiles-Catalog)
 * [Behaviour Configuration](Behaviour-Configuration)
 
 ### Output Files 
