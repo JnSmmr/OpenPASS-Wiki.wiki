@@ -20,6 +20,7 @@ While the [OpenPASS documentation](https://www.eclipse.org/simopenpass/content/h
 ### Configuration Files
 - [OpenDrive](OpenDrive)
 - [OpenScenario](OpenScenario-File-Format)
+- [ProfilesCatalog](Profiles-Catalog)
 - [Behaviour Configuration](Behaviour-Configuration)
 ### Output Files
 - [DReaM Simulation Output](Simulation-Output)
