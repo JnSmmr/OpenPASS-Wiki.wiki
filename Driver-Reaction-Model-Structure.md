@@ -28,12 +28,22 @@ Agents use their navigation module to determine their path in the simulated envi
 ## A simplified walk-through through the simulation
 
 ### Simulation start up
+* import configuration files and convert the information
+* build a representation of the 'world' described by them
+* spawn agents according to the scenario's given rules
 
 ### What happens every timestep?
 For reasons of clarity, a rough overview throughout a single agent's actions are considered.
-* 1
-* 2
-* 3
+* sensor converts and integrates information into an internal road network structure
+* sensor provides information visible/tetectable for the agent
+* information is forwarded to the main components of DReaM 
+* environment informations are interpreted and processed
+* calculated and applied to the agent are:
+** target beschleunigung
+** lateraler versatz
+** differenzwinkel
+** blinker
+** bremsstatus
 
 ### Simulation finish 
 * Information stored in the `AgentStateRecorder` is written to `DReaMOutput.xml`
