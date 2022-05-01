@@ -26,7 +26,7 @@ see: [OpenScenario](OpenScenario-File-Format)
 `VehicleModelsCatalog.xosc` defines models for different types of vehicles in OpenSCENARIO format.
 
 ### System Config Blueprint
-Modules that are to be imported and channels linking distinct modules are defined in the `systemConfigBlueprint.xml`. Unless further modules are added, no changes to the present file are required. 
+Modules that are to be imported and channels linking distinct modules are defined in the `systemConfigBlueprint.xml`. Use the file that comes with DReaM, as its modules are integrated there. Unless further modules are added, no changes to the present file are required. 
 
 ### Profiles Catalog
 The `ProfilesCatalog.xml` file contains a catalog with different profiles for traffic-rulesets, different types of vehicles and the general rules applying to them and some more specific car model informations that can be applied to the simulation's agents.
@@ -48,7 +48,7 @@ see: [Behaviour Configuration](Behaviour-Configuration)
 
 While the simulation is running, the `simulationOutput.xml` is created by the OpenPASS framework.  
 In addition to that, data and information that result from the DReaM Module are collected and written to `DReaMOutput.xml`.  
-Both files and placed in the `/bin/results` directory.
+Both files and placed in the `/build/OpenPASS/results` directory.
 The latter contains information about:
 * Agents and their stopping points
 * Possible Conflict Points
