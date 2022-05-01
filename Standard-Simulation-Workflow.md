@@ -5,7 +5,7 @@ When the simulation framework setup is finished and all required configuration f
 
 # Editing the config files
 After finishing the starting setup, you will want to edit or replace the preset configuration files. 
-The configuration folder can be found under `/bin/core/configs` and contains all config files needed by the core simulation framework as well as DReaM. Given below is a brief explanation of every configuration file and its meaning, for the most important ones further information is linked and included in this wiki.
+The configuration folder can be found under `/build/OpenPASS/configs` and contains all config files needed by the core simulation framework as well as DReaM. Given below is a brief explanation of every configuration file and its meaning, for the most important ones further information is linked and included in this wiki.
 
 ## OpenPASS configurations
 For a more detailed description of these configuration files and their contents, visit the [OpenPASS documentation](https://www.eclipse.org/simopenpass/content/html/user_guide/40_configs_in_depth.html) section about configs.
