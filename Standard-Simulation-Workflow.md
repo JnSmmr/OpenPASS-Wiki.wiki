@@ -29,7 +29,8 @@ see: [OpenScenario](OpenScenario-File-Format)
 Modules that are to be imported and channels linking distinct modules are defined in the `systemConfigBlueprint.xml`. Use the file that comes with DReaM, as its modules are integrated there. Unless further modules are added, no changes to the present file are required. 
 
 ### Profiles Catalog
-The `ProfilesCatalog.xml` file contains a catalog with different profiles for traffic-rulesets, different types of vehicles and the general rules applying to them and some more specific car model informations that can be applied to the simulation's agents.
+The `ProfilesCatalog.xml` file contains a catalog with different profiles for traffic-rulesets, vehicles and drivers in particular. The general rules applying to the vehicles and drivers and some more specific car model informations can then be applied as profiles to the simulation's agents in the scenario configuration (TODO: same file link).  
+see: [ProfilesCatalog](Profiles-Catalog)
 
 ### Simulation Configuration
 The `simulationConfig.xml` file defines core values of the simulation, most notably specifying other files and libraries that need to be imported and default traffic and environment values.
