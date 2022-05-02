@@ -39,11 +39,11 @@ For reasons of clarity, a rough overview throughout a single agent's actions are
 * information is forwarded to the main components of DReaM 
 * environment informations are interpreted and processed
 * calculated and applied to the agent are:
-** target beschleunigung
-** lateraler versatz
-** differenzwinkel
-** blinker
-** bremsstatus
+   * target beschleunigung
+   * lateraler versatz
+   * differenzwinkel
+   * blinker
+   * bremsstatus
 
 ### Simulation finish 
 * Information stored in the `AgentStateRecorder` is written to `DReaMOutput.xml`
