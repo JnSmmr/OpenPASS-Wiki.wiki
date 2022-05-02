@@ -39,6 +39,7 @@ For reasons of clarity, a rough overview throughout a single agent's actions are
 * information is forwarded to the main components of DReaM 
 * environment informations are interpreted and processed
 * calculated and applied to the agent are:
+TODO: korrekte namen!
    * target beschleunigung
    * lateraler versatz
    * differenzwinkel
