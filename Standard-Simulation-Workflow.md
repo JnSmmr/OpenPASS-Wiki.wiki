@@ -1,11 +1,11 @@
 # Getting started ||  Setup
 When using the Driver Reaction Model module for OpenPASS simulations, it is a prerequisite to be able to carry out simulation runs on the OpenPASS framework.  
 As the steps for setting it up are well-documented on the [OpenPASS](https://openpass.eclipse.org/resources/#installation) website, they won't be explained further here.  
-When the simulation framework setup is finished and all required configuration files are present (and correct) in `bin/core/configs`, the DReaM module can be used, as it merely extends the framework and does not require any additional setup steps.
+When the simulation framework setup is finished and all required configuration files are present (and correct) in `build/OpenPASS/configs`, the DReaM module can be used, as it merely extends the framework and does not require any additional setup steps.
 
 # Editing the config files
 After finishing the starting setup, you will want to edit or replace the preset configuration files. 
-The configuration folder can be found under `/build/OpenPASS/configs` and contains all config files needed by the core simulation framework as well as DReaM. Given below is a brief explanation of every configuration file and its meaning, for the most important ones further information is linked and included in this wiki.
+The configuration folder can be found under `build/OpenPASS/configs` and contains all config files needed by the core simulation framework as well as DReaM. Given below is a brief explanation of every configuration file and its meaning, for the most important ones further information is linked and included in this wiki.
 
 ## OpenPASS configurations
 For a more detailed description of these configuration files and their contents, visit the [OpenPASS documentation](https://www.eclipse.org/simopenpass/content/html/user_guide/40_configs_in_depth.html) section about configs.
@@ -52,7 +52,7 @@ see: [Behaviour Configuration](Behaviour-Configuration)
 
 While the simulation is running, the `simulationOutput.xml` is created by the OpenPASS framework.  
 In addition to that, data and information that result from the DReaM Module are collected and written to `DReaMOutput.xml`.  
-Both files and placed in the `/build/OpenPASS/results` directory.
+Both files and placed in the `build/OpenPASS/results` directory.
 The latter contains information about:
 * Agents and their stopping points
 * Possible Conflict Points
