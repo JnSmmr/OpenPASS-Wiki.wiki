@@ -40,11 +40,11 @@ For reasons of clarity, a rough overview throughout a single agent's actions are
 * environment informations are interpreted and processed
 * calculated and applied to the agent are:
 TODO: korrekte namen!  
-   * target beschleunigung
+   * target acceleration 
    * lateraler versatz
    * differenzwinkel
-   * blinker
-   * bremsstatus
+   * turning indicator state
+   * break status
 
 ### Simulation finish 
 * Information stored in the `AgentStateRecorder` is written to `DReaMOutput.xml`
