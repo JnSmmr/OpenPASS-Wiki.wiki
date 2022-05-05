@@ -3,7 +3,22 @@ The `ProfilesCatalog.xml` file contains the definition of a multitude of profile
 ## Integration of DReaM 
 With the help of AgentProfiles, it is essentially possible to assemble a desired agent by assigning a DriverProfile and a VehicleProfile to it.  
 
+```
+<AgentProfile Name="MiddleClassCarAgent" Type="Dynamic">
+  <DriverProfiles>
+    <DriverProfile Name="Regular" Probability="1.0"/>
+  </DriverProfiles>
+  <VehicleProfiles>
+    <VehicleProfile Name="Mini Cooper" Probability="0.4"/>
+    <VehicleProfile Name="BMW i3" Probability="0.3"/>
+    <VehicleProfile Name="BMW 3" Probability="0.3"/>
+  </VehicleProfiles>
+</AgentProfile>
+
+```
+
 ### DriverProfiles
+The DriverProfiles consist of all modules that are 
 --> CODE
 
 --> TABELLE PARAMS
