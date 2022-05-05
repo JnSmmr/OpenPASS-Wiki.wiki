@@ -14,7 +14,6 @@ With the help of AgentProfiles, it is essentially possible to assemble a desired
     <VehicleProfile Name="BMW 3" Probability="0.3"/>
   </VehicleProfiles>
 </AgentProfile>
-
 ```
 
 ### DriverProfiles
