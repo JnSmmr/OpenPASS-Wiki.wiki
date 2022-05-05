@@ -9,9 +9,8 @@ With the help of AgentProfiles, it is essentially possible to assemble a desired
     <DriverProfile Name="Regular" Probability="1.0"/>
   </DriverProfiles>
   <VehicleProfiles>
-    <VehicleProfile Name="Mini Cooper" Probability="0.4"/>
-    <VehicleProfile Name="BMW i3" Probability="0.3"/>
-    <VehicleProfile Name="BMW 3" Probability="0.3"/>
+    <VehicleProfile Name="Mini Cooper" Probability="0.6"/>
+    <VehicleProfile Name="BMW 3" Probability="0.4"/>
   </VehicleProfiles>
 </AgentProfile>
 ```
@@ -44,17 +43,28 @@ The DriverProfiles consist of all modules that are applied to the driver's model
 --> TABELLE PARAMS
 
 ### VehicleProfiles
-
---> CODE
-
+Additional modules defined in the SystemConfigBlueprint like driver security systems can be added as components to the VehicleProfile, the same goes for additional sensors. 
+```
+<VehicleProfiles>
+  <VehicleProfile Name="Mini Cooper">
+    <Model Name="car_mini_cooper"/>
+    <Components/>
+    <Sensors/>
+  </VehicleProfile>
+  <VehicleProfile Name="BMW 3">
+    <Model Name="car_bmw_3"/>
+    <Components/>
+    <Sensors/>
+  </VehicleProfile>
+</VehicleProfiles>
+```
 --> TABELLE PARAMS
 
 
 profile catalog:
 kann zuweisen, welcher agent welche module aus blueprint bekommt
 definiert agentenprofile welche den agenten im scenarioprofil zugewiesen werden können
-zusätzliche komponenten (sicherheitssysteme) können zu fa<hrzeugprofilen hinzugefügt werden aus Blueprint
+zusätzliche komponenten (sicherheitssysteme) können zu fahrzeugprofilen hinzugefügt werden aus Blueprint
 
--> zusammenstellen von wunschfahrzeug und agent
 
 wir haben eigenes algorithm lateral
