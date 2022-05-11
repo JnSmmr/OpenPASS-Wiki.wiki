@@ -35,7 +35,7 @@ The DriverProfiles consist of all components that the driver's model consists of
 ```
 
 |Key | Value|Description|
-|------|------|---------|
+|:-----|:-----|:--------|
 |Type | DriverReactionModel|applies DReaM to driver|
 |SensorDriverModule|SensorPerception|sensor used by DReaM|
 |AlorithmLateralModule|AlgorithmLaternal_TUDresden|special module needed for DReaM|
