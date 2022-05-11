@@ -22,16 +22,21 @@ The DriverProfiles consist of all modules that are applied to the driver's model
 <ProfileGroup Type="Driver">
   <Profile Name="Regular">
     <String Key="Type" Value="DriverReactionModel"/>
-      <String Key="SensorDriverModule" Value="Sensor_Perception"/>
+    <String Key="SensorDriverModule" Value="Sensor_Perception"/>
     <String Key="AlgorithmLateralModule" Value="Algorithm_Lateral_TUDresden"/>
+    <String Key="AlgorithmLongitudinalModule" Value="Algorithm_Longitudinal"/>
+  </Profile>
+  <Profile Name="RegularBus">
+    <String Key="Type" Value="AlgorithmAgentFollowingDriverModel"/>
+    <String Key="AlgorithmLateralModule" Value="Algorithm_LateralAfdm"/>
     <String Key="AlgorithmLongitudinalModule" Value="Algorithm_Longitudinal"/>
   </Profile>
 </ProfileGroup>
 ```
 
- 
---> CODE
-
+|Test1 | Test2|
+|------|------|
+|Test4 | Test5|
 --> TABELLE PARAMS
 
 ### VehicleProfiles
