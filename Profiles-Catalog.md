@@ -15,8 +15,6 @@ With the help of AgentProfiles, it is essentially possible to assemble a desired
 </AgentProfile>
 ```
 
---> table params?
-
 ### DriverProfiles
 The DriverProfiles consist of all modules that are applied to the driver's model. They are defined as a ProfileGroup of type "Driver".
 
@@ -24,15 +22,9 @@ The DriverProfiles consist of all modules that are applied to the driver's model
 <ProfileGroup Type="Driver">
   <Profile Name="Regular">
     <String Key="Type" Value="DriverReactionModel"/>
- <String Key="SensorDriverModule" Value="Sensor_Perception"/>
-    <String Key="AlgorithmLateralModule" Value="Algorithm_LateralAfdm"/>
-    <String Key="AlgorithmLongitudinalModule" Value="Algorithm_LongitudinalAfdm"/>
-    <Double Key="VelocityWish" Value="36.11"/>
-    <Double Key="Delta" Value="4.0"/>
-    <Double Key="TGapWish" Value="1.5"/>
-    <Double Key="MinDistance" Value="2.0"/>
-    <Double Key="MaxAcceleration" Value="1.4"/>
-    <Double Key="MaxDeceleration" Value="2.0"/>
+      <String Key="SensorDriverModule" Value="Sensor_Perception"/>
+    <String Key="AlgorithmLateralModule" Value="Algorithm_Lateral_TUDresden"/>
+    <String Key="AlgorithmLongitudinalModule" Value="Algorithm_Longitudinal"/>
   </Profile>
 </ProfileGroup>
 ```
