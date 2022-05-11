@@ -16,7 +16,7 @@ With the help of AgentProfiles, it is essentially possible to assemble a desired
 ```
 
 ### DriverProfiles
-The DriverProfiles consist of all modules that are applied to the driver's model. They are defined as a ProfileGroup of type "Driver".
+The DriverProfiles consist of all components that the driver's model consists of. They are defined as a ProfileGroup of type "Driver".
 
 ```
 <ProfileGroup Type="Driver">
@@ -36,10 +36,11 @@ The DriverProfiles consist of all modules that are applied to the driver's model
 
 |Key | Value|Description|
 |------|------|---------|
-|Test4 | Test5|TEst6|
+|Type | DriverReactionModel|applies DReaM to driver|
+|SensorDriverModule|SensorPerception|sensor used by DReaM|
+|AlorithmLateralModule|AlgorithmLaternal_TUDresden|special module needed for DReaM|
+|AlgorithmLongitudinalModule|AlgorithmLongitudinal|Identical to OpenPASS standard|
 
-
---> TABELLE PARAMS
 
 ### VehicleProfiles
 Additional modules defined in the SystemConfigBlueprint like driver security systems can be added as components to the VehicleProfile, the same goes for additional sensors. 
@@ -57,8 +58,6 @@ Additional modules defined in the SystemConfigBlueprint like driver security sys
   </VehicleProfile>
 </VehicleProfiles>
 ```
---> TABELLE PARAMS
-
 
 profile catalog:
 kann zuweisen, welcher agent welche module aus blueprint bekommt
