@@ -58,11 +58,3 @@ Additional modules defined in the SystemConfigBlueprint like driver security sys
   </VehicleProfile>
 </VehicleProfiles>
 ```
-
-profile catalog:
-kann zuweisen, welcher agent welche module aus blueprint bekommt
-definiert agentenprofile welche den agenten im scenarioprofil zugewiesen werden können
-zusätzliche komponenten (sicherheitssysteme) können zu fahrzeugprofilen hinzugefügt werden aus Blueprint
-
-
-wir haben eigenes algorithm lateral
